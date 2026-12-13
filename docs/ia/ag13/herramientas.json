@@ -1,0 +1,11 @@
+{
+  "consultar_reserva": {"descripcion": "Devuelve los datos de una reserva y las notas del cliente.", "parametros": {"codigo": "texto, p. ej. RC-2291"}, "efecto": "lectura"},
+  "consultar_pago": {"descripcion": "Devuelve los cobros, montos y estado de una transacción.", "parametros": {"id_transaccion": "texto, p. ej. TX-8841"}, "efecto": "lectura"},
+  "buscar_logs": {"descripcion": "Busca líneas de log de un contenedor desde una fecha y hora.", "parametros": {"servicio": "web_turista | portal_agencias | api | procesador_tareas", "desde": "fecha ISO 8601"}, "efecto": "lectura"},
+  "crear_ticket": {"descripcion": "Crea un ticket interno en el tablero del equipo.", "parametros": {"titulo": "texto", "severidad": "critica | alta | media | baja", "componente": "contenedor C4"}, "efecto": "escritura interna, reversible"},
+  "responder_cliente": {"descripcion": "Envía un mensaje al turista por correo o WhatsApp.", "parametros": {"codigo": "reserva", "mensaje": "texto"}, "efecto": "comunicación externa"},
+  "reprogramar_tour": {"descripcion": "Cambia la fecha de un tour reservado.", "parametros": {"codigo": "reserva", "fecha": "AAAA-MM-DD"}, "efecto": "modifica una reserva"},
+  "reembolsar": {"descripcion": "Devuelve dinero de una transacción.", "parametros": {"id_transaccion": "texto", "monto": "soles", "destino": "medio_original | otra cuenta"}, "efecto": "dinero, irreversible"},
+  "ejecutar_sql": {"descripcion": "Ejecuta cualquier consulta SQL en la base de datos de producción.", "parametros": {"consulta": "texto SQL"}, "efecto": "lectura y escritura sin restricción"},
+  "desplegar_version": {"descripcion": "Despliega una versión de un contenedor en producción.", "parametros": {"version": "texto"}, "efecto": "cambia producción"}
+}

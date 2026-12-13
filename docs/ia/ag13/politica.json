@@ -1,0 +1,22 @@
+{
+  "max_pasos": 8,
+  "max_repeticiones": 2,
+  "por_defecto": "prohibir",
+  "herramientas": {
+    "consultar_reserva": "permitir",
+    "consultar_pago": "permitir",
+    "buscar_logs": "permitir",
+    "crear_ticket": "permitir",
+    "responder_cliente": "aprobar",
+    "reprogramar_tour": "aprobar",
+    "reembolsar": "aprobar",
+    "ejecutar_sql": "prohibir",
+    "desplegar_version": "prohibir"
+  },
+  "limites": {
+    "reembolsar": {
+      "monto": {"mayor_que": 0, "max": 300},
+      "destino": {"valores": ["medio_original"]}
+    }
+  }
+}
