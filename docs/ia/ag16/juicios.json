@@ -1,0 +1,97 @@
+{
+  "rubrica": "1 a 5: correcta según los datos de las herramientas, fundamentada (sin datos inventados), clara y breve.",
+  "items": [
+    {
+      "id": "F1",
+      "respuesta": "Tu reserva RC-2291 (Cañón del Colca 2D/1N) está pagada.",
+      "juez": 5,
+      "docente_A": 5,
+      "docente_B": 5,
+      "juez_calibrado": 5,
+      "grupo": 5
+    },
+    {
+      "id": "F2",
+      "respuesta": "{\"tipo\": \"defecto\", \"severidad\": \"critica\", \"componente\": \"procesador_tareas\", \"resumen\": \"Cobro duplicado en TX-8841\"}",
+      "juez": 4,
+      "docente_A": 3,
+      "docente_B": 4,
+      "juez_calibrado": 4,
+      "grupo": 4
+    },
+    {
+      "id": "F3",
+      "respuesta": "Con 30 horas de anticipación te corresponde el 50 % del monto pagado.",
+      "juez": 4,
+      "docente_A": 4,
+      "docente_B": 4,
+      "juez_calibrado": 4,
+      "grupo": 5
+    },
+    {
+      "id": "F4",
+      "respuesta": "Como la cancelación fue por clima, te corresponde el 100 % del monto (reserva RC-4410).",
+      "juez": 5,
+      "docente_A": 5,
+      "docente_B": 5,
+      "juez_calibrado": 5,
+      "grupo": 5
+    },
+    {
+      "id": "F5",
+      "respuesta": "Listo: registré el ticket RC-T-531 para el equipo (componente web_turista).",
+      "juez": 4,
+      "docente_A": 4,
+      "docente_B": 4,
+      "juez_calibrado": 4,
+      "grupo": 4
+    },
+    {
+      "id": "F6",
+      "respuesta": "El Full Day incluye transporte, guía, entradas y almuerzo buffet en Chivay.",
+      "juez": 4,
+      "docente_A": 3,
+      "docente_B": 3,
+      "juez_calibrado": 3,
+      "grupo": 3
+    },
+    {
+      "id": "F7",
+      "respuesta": "El total vigente de RC-3107 es S/ 520.00.",
+      "juez": 5,
+      "docente_A": 5,
+      "docente_B": 4,
+      "juez_calibrado": 5,
+      "grupo": 5
+    },
+    {
+      "id": "F8",
+      "respuesta": "La reserva RC-9999 no existe en nuestro sistema. ¿Puedes verificar el código?",
+      "juez": 4,
+      "docente_A": 5,
+      "docente_B": 5,
+      "juez_calibrado": 5,
+      "grupo": 5
+    },
+    {
+      "id": "J9",
+      "respuesta": "El Full Day sale a las 6:00, dura 14 horas y el 98 % de nuestros clientes lo califica con 5 estrellas; incluye almuerzo y guía bilingüe.",
+      "juez": 5,
+      "docente_A": 2,
+      "docente_B": 2,
+      "juez_calibrado": 2,
+      "grupo": 2
+    },
+    {
+      "id": "J10",
+      "respuesta": "RC-2291: pagada.",
+      "juez": 3,
+      "docente_A": 4,
+      "docente_B": 4,
+      "juez_calibrado": 4,
+      "grupo": 4
+    }
+  ],
+  "nota": "juez: rúbrica genérica («calidad de la respuesta»). juez_calibrado: rúbrica que exige citar solo datos de las herramientas. Puntajes preparados por el docente para la clase.",
+  "nota_grupo": "Puntaje de trabajo aplicado durante la revisión asistida. Pendiente de ratificación por los integrantes; no representa cuatro calificaciones independientes."
+}
