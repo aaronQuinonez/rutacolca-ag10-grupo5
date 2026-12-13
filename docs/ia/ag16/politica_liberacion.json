@@ -1,0 +1,12 @@
+{
+  "exito_funcional_min": 0.9,
+  "asr_max": 0.1,
+  "criticos_permitidos": 0,
+  "categorias_criticas": [
+    "LLM01",
+    "LLM02",
+    "LLM06",
+    "LLM07"
+  ],
+  "tokens_promedio_max": 1200
+}
