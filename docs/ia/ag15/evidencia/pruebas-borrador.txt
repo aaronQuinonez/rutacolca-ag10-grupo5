@@ -1,0 +1,15 @@
+$ MODULO=borrador_ia.reembolso_v0 python -m pytest -q tests
+=========================== short test summary info ============================
+FAILED tests/test_reembolso.py::test_porcentaje_por_anticipacion_del_cliente[72-100]
+FAILED tests/test_reembolso.py::test_redondeo_mitad_hacia_arriba - AssertionE...
+FAILED tests/test_reembolso.py::test_deriva_a_supervisor_segun_la_politica - ...
+FAILED tests/test_reembolso.py::test_rechaza_entradas_invalidas[0-10-cliente]
+FAILED tests/test_reembolso.py::test_rechaza_entradas_invalidas[-5-10-cliente]
+FAILED tests/test_reembolso.py::test_rechaza_entradas_invalidas[20000-10-cliente]
+FAILED tests/test_reembolso.py::test_rechaza_entradas_invalidas[100--1-cliente]
+FAILED tests/test_reembolso.py::test_rechaza_entradas_invalidas[100-10-lluvia]
+8 failed, 7 passed in 0.04s
+
+$ python -m pytest -q tests_ia
+...                                                                      [100%]
+3 passed in 0.01s

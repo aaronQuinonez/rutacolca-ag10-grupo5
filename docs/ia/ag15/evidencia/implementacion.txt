@@ -1,0 +1,14 @@
+$ python -m pytest -q tests
+...............                                                          [100%]
+15 passed in 0.48s
+
+$ python calidad/verificar.py rutacolca.reembolso
+PASA  1. Pruebas de la spec     15 passed in 0.06s
+PASA  2. Cobertura >= 90 %      91 %
+PASA  3. Estilo y errores       sin avisos
+PASA  4. Seguridad (bandit)     sin hallazgos medios o altos
+PASA  5. Complejidad <= 10      máxima 4
+PASA  6. Dependencias aprobadas solo stdlib, aprobadas o internas
+PASA  7. Regla de la política   usa politica.LIMITE_AGENTE
+
+Resultado: 7/7 compuertas
