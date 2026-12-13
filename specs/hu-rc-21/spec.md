@@ -37,8 +37,14 @@ Escenario: monto pagado igual a cero
   Cuando el cliente cancela 72 horas antes
   Entonces el cálculo se rechaza con ValueError
 
-Escenario: reembolso igual al límite del agente
-  Dado un pago de S/ 300.00
-  Cuando el cliente cancela 72 horas antes
-  Entonces el reembolso es S/ 300.00 (100 %) y no se deriva
+Esquema del escenario: reembolso en el límite del agente y un céntimo por encima
+  Dado un pago de S/ <pago>
+  Cuando el operador cancela por clima 5 horas antes del tour
+  Entonces el reembolso es S/ <pago> (100 %)
+  Y la derivación a un supervisor es <deriva>
+
+  Ejemplos:
+    | pago   | deriva |
+    | 300.00 | no     |
+    | 300.01 | sí     |
 ```
