@@ -1,0 +1,6 @@
+# Dependencias aprobadas por el equipo (además de la biblioteca estándar)
+pytest
+pytest-cov
+ruff
+bandit
+radon
