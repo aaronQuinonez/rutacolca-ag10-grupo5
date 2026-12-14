@@ -1,0 +1,23 @@
+$ pytest -q tests/test_reembolso.py -k deriva (borrador v0)
+F                                                                        [100%]
+=================================== FAILURES ===================================
+__________________ test_deriva_a_supervisor_segun_la_politica __________________
+
+    def test_deriva_a_supervisor_segun_la_politica():
+        en_el_limite = calc("300.00", 5, "clima")
+        assert en_el_limite["requiere_supervisor"] is False
+        assert en_el_limite["monto"] == Decimal("300.00")
+        assert en_el_limite["porcentaje"] == 100
+
+        sobre_el_limite = calc("300.01", 5, "clima")
+>       assert sobre_el_limite["requiere_supervisor"] is True
+E       assert False is True
+
+tests/test_reembolso.py:31: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_reembolso.py::test_deriva_a_supervisor_segun_la_politica - ...
+1 failed, 14 deselected in 0.03s
+
+$ pytest -q tests/test_reembolso.py -k deriva (implementación)
+.                                                                        [100%]
+1 passed, 14 deselected in 0.01s

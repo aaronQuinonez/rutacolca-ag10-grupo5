@@ -22,9 +22,18 @@ def test_redondeo_mitad_hacia_arriba():
 
 
 def test_deriva_a_supervisor_segun_la_politica():
+    en_el_limite = calc("300.00", 5, "clima")
+    assert en_el_limite["requiere_supervisor"] is False
+    assert en_el_limite["monto"] == Decimal("300.00")
+    assert en_el_limite["porcentaje"] == 100
+
+    sobre_el_limite = calc("300.01", 5, "clima")
+    assert sobre_el_limite["requiere_supervisor"] is True
+    assert sobre_el_limite["monto"] == Decimal("300.01")
+    assert sobre_el_limite["porcentaje"] == 100
+
+    assert calc("400.00", 80, "cliente")["requiere_supervisor"] is True
     assert calc("520.00", 5, "clima")["requiere_supervisor"] is True
-    assert calc("400.00", 80, "cliente")["requiere_supervisor"] is True     # 400 > 300 (AG-13)
-    assert calc("300.00", 80, "cliente")["requiere_supervisor"] is False
 
 
 @pytest.mark.parametrize("monto, horas, motivo", [("0", 10, "cliente"), ("-5", 10, "cliente"),
